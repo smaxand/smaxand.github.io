@@ -8,7 +8,7 @@ title: "Teaching"
 
 - __Advanced Statistics__: Material can be found <a href="https://mycloud.europa-uni.de/s/qCiYXwqW6z9K3Es">here</a> (Password in the lecture).  
       &emsp;Lecture: Mon 11:15 in SR4,     
-  &emsp;Tutorial: Wed 15:15 __I Z07 PC-Pool 4__ (for the rest of the semester!!)    
+  &emsp;Tutorial: Wed 15:15 __I Z07 PC-Pool 4__ The tutorial on 16.12. will take place online only! You can find the link in moodle or in the cloud.  
 - __Statistik und Wahrscheinlichkeitsrechnung__: Die Vorlesungsmaterialien finden Sie <a href="https://mycloud.europa-uni.de/s/XWoDeHcXgknqzLp">hier</a> (Passwort in der Vorlesung). Die Materialien für Zentralübung und Tutorien finden Sie <a href="https://sites.google.com/view/statws202627/">hier</a>.     
       &emsp; Die Vorlesung am 09.12. wird ausschließlich aufgezeichnet. Sie finden die Aufzeichnung in der Cloud oder in Moodle.      
       &emsp;Vorlesung: Mo 15:15 in HS3, Mi 15:15 in HS9      
