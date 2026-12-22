@@ -10,7 +10,6 @@ title: "Teaching"
       &emsp;Lecture: Mon 11:15 in SR4,     
   &emsp;Tutorial: Wed 15:15 __I Z07 PC-Pool 4__ The tutorial on 16.12. will take place online only! You can find the link in moodle or in the cloud.  
 - __Statistik und Wahrscheinlichkeitsrechnung__: Die Vorlesungsmaterialien finden Sie <a href="https://mycloud.europa-uni.de/s/XWoDeHcXgknqzLp">hier</a> (Passwort in der Vorlesung). Die Materialien für Zentralübung und Tutorien finden Sie <a href="https://sites.google.com/view/statws202627/">hier</a>.     
-      &emsp; Die Vorlesung am 16.12. wird ausschließlich aufgezeichnet. Sie finden die Aufzeichnung in der Cloud oder in Moodle.      
       &emsp;Vorlesung: Mo 15:15 in HS3, Mi 15:15 in HS9      
       &emsp;Zentralübung: Di 9:15 in HS9    
       &emsp;Tutorien:   Mo, 09.15 - 10:45, SR 3 oder      
@@ -24,7 +23,8 @@ title: "Teaching"
 
 ## Lectures & Seminars
 
-Advanced Statistics (Leipzig University)      
+Topics in Applied Economics (Leipzig University)      
+Advanced Statistics (Leipzig University)        
 Project Seminar Data Science & Decision Support (EU Viadrina)   
 Data Analysis for Business and Economics (EU Viadrina)  
 Statistik/Statistics (EU Viadrina, Leipzig University)  
